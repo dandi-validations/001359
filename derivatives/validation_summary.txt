@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 10117
+By severity:
+  ERROR: 3519
+  WARNING: 6207
+  INFO: 391
+By validator:
+  nwbinspector: 6207
+  pynwb: 3519
+  dandi: 391
+By standard:
+  N/A: 6207
+  NWB: 3519
+  DANDI-LAYOUT: 391
